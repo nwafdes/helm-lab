@@ -29,6 +29,8 @@ The learner also says they know the CKA content (27 Dec). Treat that as true whe
 | NetworkPolicy: allow the pod's port, not the Service's | 1 | Lab 01: missed it. Lab 03: opened the right pod port | Again, in a different setting |
 | NetworkPolicy: both directions, and one gate per pod | 1 | Lab 02: thought a policy can't cause partial failures, and needed a hint. Lab 03: fixed egress and ingress | Predict which calls pass, from the policies alone |
 | NetworkPolicy: rules add up, with no order | 1 | Lab 01, 28 Dec: explained it correctly, after searching the web | Same lab as above |
+| Finding which paths an app serves | 1 | Lab 04, 30 Dec: "the main difficulty". Lab 05, 30 Dec: read the routes in the ConfigMaps, with no hint | Again on another day, with an app whose routes aren't in a ConfigMap |
+| Ingress: what `rewrite-target` does | 1 | Lab 04: "I don't understand the concept of it". Lab 05, 30 Dec: explained that the backend sees a different path, and kept each rewrite in its own Ingress | Say what the pod receives, before sending the request |
 | Growing a node's disk with LVM | 6 | 27 Dec: asked what the commands do, grew both nodes, then gave the right order for next time | Do it again without notes |
 
 ## To learn: method
@@ -47,9 +49,8 @@ In order, stage by stage.
 
 | Skill | Stage | Evidence | Missing step |
 |---|---|---|---|
-| Finding which paths an app serves | 1 | Lab 04, 30 Dec, own words: "the main difficulty" | Knowing where to look |
-| Ingress: capture groups and `rewrite-target` | 1 | Lab 04, own words: "I don't understand the concept of it" | How it works |
-| Ingress: `use-regex` and its effect on the whole hostname | 1 | Lab 04: two hints | How it works |
+| Ingress: reading and writing the regex and its capture groups | 1 | Lab 04: needed a hint on which group the rewrite uses. Lab 05, 30 Dec, own words: took the regex from AI after describing the concept | How it works |
+| Ingress: `use-regex` and its effect on the whole hostname | 1 | Lab 04: two hints. Lab 05: ended `/map` correctly, but the regex came from AI, so it isn't shown yet *(inferred)* | How it works |
 | DNS in the cluster: egress to it, and testing it alone | 1 | Lab 01: found with web and AI help, not tested since | Knowing it can be blocked |
 | Ingress: TLS | 1 | Not tested here | Not started |
 | Gateway API | 1 | Not tested here. It replaces the retired ingress-nginx | Not started |
